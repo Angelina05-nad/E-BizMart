@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Global */
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* LOGIN & REGISTER*/
+.img-logreg {
+  margin: 15px auto;
+  display: block;
+}
+
+body.logreg {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at 30% 30%, #a4ce3e, #7fa73f 60%, #3c593c);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+input.form-control{
+  border-radius: 50px;
+}
+.logreg  .container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.container h1 {
+    font-weight: 600;
+    margin: 15px;
+    text-align: center;
+}
+
+.form-label {
+    font-weight: 500;
+    color: #333;
+}
+
+.form-control {
+    border-radius: 8px;
+    height: 45px;
+    font-size: 15px;
+}
+
+.btn-logreg,
+.btn-primary {
+  color: white;
+    display: block;         
+    margin: 20px auto;      
+    background-color: #a4ce3e;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    width: 100%; 
+}
+
+.btn-logreg:hover,
+.btn-primary:hover {
+  color: white;
+    background-color: #7c9b2e;
+}
+
+p.text-center a {
+    text-decoration: none;
+    color: #a4ce3e;
+    font-weight: 500;
+}
+
+p.text-center a:hover {
+    text-decoration: underline;
+}
+
+/* Optional: Adjust spacing on smaller screens */
+@media (max-width: 500px) {
+    .container {
+        margin: 20px;
+        padding: 30px 20px;
+    }
+}
+
+
+
